@@ -1,3 +1,10 @@
+## Migration notice
+
+This repository has moved to Codeberg.
+
+<https://codeberg.org/KBNLresearch/topic2solr>
+
+
 Mongodb
 ---
 Om lokaal te draaien op ubuntu:
